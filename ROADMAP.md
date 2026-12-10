@@ -24,6 +24,8 @@ every "##" heading is a phase, the checkboxes "- [ ]" / "- [x]" give the progres
 - [x] Consolidated SIP 5-min data (free with an Alpaca key), panel of 15 pre-specified pairs with pooled test, earnings windows + notebook 06
 - [x] Panel of 20 single stocks, idiosyncratic attention, 1- and 3-day earnings windows, week-clustered test, signature plot and subsampled RV + notebook 07
 - [ ] Pre-registered replication of the earnings reaction-day effect (other stocks or the next quarters)
+  - [x] Written pre-registration (preregistration/earnings-reaction-replication.md) and replication script
+  - [ ] Run the replication after 2026-12-01 (new sample; original sample after 2027-07-01) on the new data, without changing the plan
 
 ## Quality pass (2026-12-10)
 - [x] Code simplified (shared helpers `attention_features`, `r2_vs_mean`, `cw_diff`) and commented with the intuition; results unchanged
@@ -48,7 +50,8 @@ every "##" heading is a phase, the checkboxes "- [ ]" / "- [x]" give the progres
 - 2026-12-10 quality pass: method and numbers unchanged on purpose (every results CSV regenerated from the cache and compared with the previous one). Notebook 01 left untouched because Alessio is editing it.
 
 ## Log
-- 2026-12-10: quality pass: simpler commented code, README rewritten around the intuition (~80 lines), glossary/maths/extensions/critical review moved to `docs/`, figures to `figures/`, intuition paragraph in notebooks 02-07, roadmap in English with explain-back questions; results identical
+- 2026-12-10: quality pass: simpler commented code, README rewritten around the intuition (~80 lines), glossary/maths/extensions/critical review moved to `docs/`, figures to `figures/`, intuition paragraph in notebooks 02-07, roadmap in English with explain-back questions; results identical; `src/replicate_earnings.py` left unchanged (pre-registered)
+- 2026-11-21: 🤖 ROADMAP translated to English. 🤖 pre-registration of the replication on the earnings reaction day (20 new stocks from a fixed list, single primary test, run from 2026-12-01) and script `src/replicate_earnings.py` with synthetic tests; no new data analyzed
 - 2026-11-20: 95% error bars (HAC SE of the R2 gain) in all bar charts; results regenerated, p-values unchanged. No interval excludes zero (except 1 stock of 20 on the earnings day with raw attention)
 - 2026-11-20: User-Agent of the Wikimedia requests = repo URL (no personal contact in tracked code)
 - 2026-11-19: panel of 20 stocks: with raw attention p=2e-5 (false signal from common Wikipedia traffic), with idiosyncratic attention mean gain -0.10% and 19/20 negative; earnings reaction day +0.49% R2, p=0.064 with weekly clusters (a hint); earnings dates verified; subsampling changes nothing. SEC EDGAR discarded (needs an email in the User-Agent)

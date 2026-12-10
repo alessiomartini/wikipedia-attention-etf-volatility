@@ -53,7 +53,9 @@ Glossary, exact setup and formulas: [`docs/method.md`](docs/method.md).
   stocks, raw attention gives p = 2e-5 until the market-wide traffic component is removed; then the mean
   gain is -0.10%, negative for 19 of 20 stocks.
 - **What remains**: a small hint on earnings reaction days (+0.49% R², p = 0.064 after clustering by
-  week). Worth a pre-registered replication, not a result.
+  week). Worth a replication, not a result: the replication is pre-registered in
+  [`preregistration/`](preregistration/earnings-reaction-replication.md) (fixed sample and single primary
+  test, run on new data only).
 
 Assumptions, alternatives, limits and ML ideas: [`docs/critical-review.md`](docs/critical-review.md).
 
@@ -65,6 +67,7 @@ Assumptions, alternatives, limits and ML ideas: [`docs/critical-review.md`](docs
 | `src/intraday.py` | Realized variance from intraday bars (Alpaca IEX or SIP), HAR-RV, weekday controls |
 | `src/panel.py` | 15 pre-specified pairs, pooled test, earnings reaction days |
 | `src/stocks.py` | 20 single stocks, idiosyncratic attention, earnings events clustered by week |
+| `src/replicate_earnings.py` | Pre-registered replication of the earnings-day effect (frozen: see `preregistration/`) |
 | `tests/` | No look-ahead, realized-variance arithmetic, earnings-day mapping |
 | `notebooks/01-07` | The story step by step, with figures and explanations (start here) |
 | `results/`, `figures/` | Committed result tables and figures |
@@ -81,6 +84,7 @@ python -m src.model_pipeline     # daily design, six pairs: results/results.csv,
 python -m src.intraday           # SIP 5-min (needs ALPACA_KEY / ALPACA_SECRET, ~25 min first run)
 python -m src.panel              # 15-pair panel + earnings windows
 python -m src.stocks             # 20 single stocks
+python -m src.replicate_earnings --sample new   # pre-registered replication (refuses to run before 2026-12-01)
 python -m pytest tests
 jupyter nbconvert --to notebook --execute --inplace notebooks/0*.ipynb
 ```
