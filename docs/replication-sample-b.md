@@ -62,7 +62,7 @@ The 20th survivor was AXP, so LOW, UPS, ABT and UNP were not screened. All survi
 
 - `src/replicate_earnings.py`, `src/stocks.py` and `src/intraday.py` are unchanged.
 - The registered script does not apply section 5 itself. `src/screen_candidates.py` does, and its output was
-  committed (`1386cd6`) before any result was computed.
+  committed before any result was computed ([commit 1386cd6, kept in PR 15](https://github.com/alessiomartini/wikipedia-attention-etf-volatility/pull/15/commits/1386cd6)).
 - Rule 1 was applied literally: a page that was moved and later moved back is excluded. Moves were read from the
   move log of the listed title and from the "moved page" entries of the page history.
 - Rule 4 does not define "missing": counted as SPY session days on which the stock has no realized variance.

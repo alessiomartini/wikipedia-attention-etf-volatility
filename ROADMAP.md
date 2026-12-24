@@ -52,7 +52,7 @@ every "##" heading is a phase, the checkboxes "- [ ]" / "- [x]" give the progres
 - 2026-12-10 quality pass: method and numbers unchanged on purpose (every results CSV regenerated from the cache and compared with the previous one). Notebook 01 left untouched because Alessio is editing it.
 
 ## Log
-- 2026-12-24: pre-registered replication on 20 new stocks run once (6 candidates excluded by rule 1, sample frozen before any result): primary p = 0.384, mean reaction-day R2 gain -0.06%, replication fails the registered rule; interpretation to be written by Alessio
+- 2026-12-24: pre-registered replication on 20 new stocks run once (6 candidates excluded by rule 1, sample frozen before any result): primary p = 0.384, mean reaction-day R2 gain -0.06%, replication fails the registered rule; interpretation to be written by Alessio (PR 15)
 - 2026-12-10: quality pass: simpler commented code, README rewritten around the intuition (~80 lines), glossary/maths/extensions/critical review moved to `docs/`, figures to `figures/`, intuition paragraph in notebooks 02-07, roadmap in English with explain-back questions; results identical; `src/replicate_earnings.py` left unchanged (pre-registered)
 - 2026-11-21: 🤖 ROADMAP translated to English. 🤖 pre-registration of the replication on the earnings reaction day (20 new stocks from a fixed list, single primary test, run from 2026-12-01) and script `src/replicate_earnings.py` with synthetic tests; no new data analyzed
 - 2026-11-20: 95% error bars (HAC SE of the R2 gain) in all bar charts; results regenerated, p-values unchanged. No interval excludes zero (except 1 stock of 20 on the earnings day with raw attention)
