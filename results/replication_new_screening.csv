@@ -1,0 +1,27 @@
+ticker,page,redirect,moves,zero_view_days,n_reaction_oos,earn_rv_ratio,share_days_no_bars,share_days_no_rv,excluded_by
+ORCL,Oracle_Corporation,False,,0.0,31.0,4.98064,0.0,0.0,
+V,Visa_Inc.,False,,0.0,32.0,3.1514,0.0,0.0,
+LLY,Eli_Lilly_and_Company,False,,0.0,32.0,4.06678,0.0,0.0,
+MA,Mastercard,False,2017-05-21 log: Mastercard -> Mastercard (del) | 2017-05-21 log: Mastercard -> Mastercard.old | 2018-05-07 history: moved page [[MasterCard]] to [[Mastercard]],,,,,,1
+PG,Procter_&_Gamble,False,,0.0,31.0,3.04879,0.0,0.0,
+HD,Home_Depot,False,2024-10-06 log: Home Depot -> The Home Depot | 2024-10-06 history: moved page [[The Home Depot]] to [[Home Depot]] | 2024-10-06 history: moved page [[Home Depot]] to [[The Home Depot]] | 2024-04-23 history: moved page [[The Home Depot]] to [[Home Depot]],,,,,,1
+COST,Costco,False,,0.0,31.0,3.06471,0.0,0.0,
+ABBV,AbbVie,False,2016-02-08 log: AbbVie -> AbbVie Inc. | 2020-06-07 history: moved page [[AbbVie Inc.]] to [[AbbVie]] | 2016-02-08 history: moved page [[AbbVie]] to [[AbbVie Inc.]],,,,,,1
+UNH,UnitedHealth_Group,False,,0.0,31.0,3.52039,0.0,0.0,
+MRK,Merck_&_Co.,False,,0.0,32.0,3.53605,0.0,0.0,
+IBM,IBM,False,,0.0,31.0,4.1666,0.0,0.0,
+QCOM,Qualcomm,False,,0.0,31.0,3.41519,0.0,0.0,
+TXN,Texas_Instruments,False,,0.0,31.0,3.53821,0.0,0.0,
+CAT,Caterpillar_Inc.,False,,0.0,31.0,3.71617,0.0,0.0,
+HON,Honeywell,False,,0.0,32.0,3.71062,0.0,0.0,
+LMT,Lockheed_Martin,False,,0.0,32.0,5.00961,0.0,0.0,
+AMGN,Amgen,False,,0.0,31.0,3.47116,0.0,0.0,
+SBUX,Starbucks,False,,0.0,31.0,4.50911,0.0,0.0,
+NKE,"Nike,_Inc.",False,"2023-01-19 log: Nike, Inc. -> Nike (company) | 2023-02-11 history: moved page [[Nike (company)]] to [[Nike, Inc.]] | 2023-01-19 history: moved page [[Nike, Inc.]] to [[Nike (company)]]",,,,,,1
+VZ,Verizon_Communications,True,2024-03-09 log: Verizon Communications -> Verizon | 2024-03-09 history: moved page [[Verizon Communications]] to [[Verizon]],,,,,,1
+T,AT&T,False,2019-01-28 log: AT&T -> AT&T Inc. (2005) | 2019-01-28 history: moved page [[AT&T Inc. (2005)]] to [[AT&T]] | 2019-01-28 history: moved page [[AT&T]] to [[AT&T Inc. (2005)]],,,,,,1
+CMCSA,Comcast,False,,0.0,31.0,4.44191,0.0,0.0,
+WFC,Wells_Fargo,False,,0.0,31.0,3.82203,0.0,0.0,
+C,Citigroup,False,,0.0,31.0,3.31719,0.0,0.0,
+MS,Morgan_Stanley,False,,0.0,31.0,2.75858,0.0,0.0,
+AXP,American_Express,False,,0.0,31.0,3.34282,0.0,0.0,
