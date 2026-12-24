@@ -1,0 +1,2 @@
+n_events,n_weeks,stat,p,mean_stock_r2_gain,n_stocks_positive,n_stocks,success
+625,181,0.29506,0.38398,-0.00065,10,20,False

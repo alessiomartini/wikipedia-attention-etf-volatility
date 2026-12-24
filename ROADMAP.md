@@ -25,7 +25,9 @@ every "##" heading is a phase, the checkboxes "- [ ]" / "- [x]" give the progres
 - [x] Panel of 20 single stocks, idiosyncratic attention, 1- and 3-day earnings windows, week-clustered test, signature plot and subsampled RV + notebook 07
 - [ ] Pre-registered replication of the earnings reaction-day effect (other stocks or the next quarters)
   - [x] Written pre-registration (preregistration/earnings-reaction-replication.md) and replication script
-  - [ ] Run the replication after 2026-12-01 (new sample; original sample after 2027-07-01) on the new data, without changing the plan
+  - [x] New sample (B) run once on 2026-12-24, plan unchanged: primary p = 0.384, rule not met ([numbers](docs/replication-sample-b.md))
+  - [ ] Alessio writes the interpretation of sample B and updates the README (pre-registration, section 7)
+  - [ ] Original sample (A), new quarters: run no earlier than 2027-07-01
 
 ## Quality pass (2026-12-10)
 - [x] Code simplified (shared helpers `attention_features`, `r2_vs_mean`, `cw_diff`) and commented with the intuition; results unchanged
@@ -50,6 +52,7 @@ every "##" heading is a phase, the checkboxes "- [ ]" / "- [x]" give the progres
 - 2026-12-10 quality pass: method and numbers unchanged on purpose (every results CSV regenerated from the cache and compared with the previous one). Notebook 01 left untouched because Alessio is editing it.
 
 ## Log
+- 2026-12-24: pre-registered replication on 20 new stocks run once (6 candidates excluded by rule 1, sample frozen before any result): primary p = 0.384, mean reaction-day R2 gain -0.06%, replication fails the registered rule; interpretation to be written by Alessio
 - 2026-12-10: quality pass: simpler commented code, README rewritten around the intuition (~80 lines), glossary/maths/extensions/critical review moved to `docs/`, figures to `figures/`, intuition paragraph in notebooks 02-07, roadmap in English with explain-back questions; results identical; `src/replicate_earnings.py` left unchanged (pre-registered)
 - 2026-11-21: 🤖 ROADMAP translated to English. 🤖 pre-registration of the replication on the earnings reaction day (20 new stocks from a fixed list, single primary test, run from 2026-12-01) and script `src/replicate_earnings.py` with synthetic tests; no new data analyzed
 - 2026-11-20: 95% error bars (HAC SE of the R2 gain) in all bar charts; results regenerated, p-values unchanged. No interval excludes zero (except 1 stock of 20 on the earnings day with raw attention)
